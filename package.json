@@ -1,0 +1,26 @@
+{
+  "name": "debugging_with_eslint_in_javascript",
+  "version": "1.0.0",
+  "description": "You're a junior software engineer at a tech company that develops web applications for various clients. One of your tasks is to debug and improve a JavaScript function using ESLint. The code you receive from a senior developer has some errors and lacks proper structure. Your job is to debug the function using ESLint, make sure it runs correctly, and ensure it follows best practices.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Enos22/Debugging_With_EsLint_in_JavaScript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Enos22/Debugging_With_EsLint_in_JavaScript/issues"
+  },
+  "homepage": "https://github.com/Enos22/Debugging_With_EsLint_in_JavaScript#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.6.0",
+    "globals": "^17.7.0"
+  }
+}
